@@ -1,0 +1,11 @@
+[
+  "square_footage",
+  "bedrooms",
+  "bathrooms",
+  "floors",
+  "age_of_house",
+  "has_waterfront",
+  "condition_score",
+  "location_tier_Tier_2",
+  "location_tier_Tier_3"
+]
